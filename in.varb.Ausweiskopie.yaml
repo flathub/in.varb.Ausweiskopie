@@ -40,8 +40,8 @@ modules:
   - name: python
     sources:
       - type: archive
-        url: https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz
-        sha256: de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032
+        url: https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tar.xz
+        sha256: 700b6544c39dab58dcde2d9358e77a3408995aa1bf9fa6eb51105432fe4e6335
         x-checker-data:
           type: html
           # Stay on 3.14.x until a newer series is tested with the app dependencies.
@@ -60,8 +60,8 @@ modules:
       - '*'
     sources:
       - type: archive
-        url: https://dbus.freedesktop.org/releases/dbus/dbus-1.16.2.tar.xz
-        sha256: 0ba2a1a4b16afe7bceb2c07e9ce99a8c2c3508e5dec290dbb643384bd6beb7e2
+        url: https://dbus.freedesktop.org/releases/dbus/dbus-1.16.6.tar.xz
+        sha256: b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a
         x-checker-data:
           type: html
           url: https://dbus.freedesktop.org/releases/dbus/
